@@ -499,7 +499,7 @@ mod tests {
             brand_color: None,
         }];
         let engines = all_engines(&[custom, broken].concat(), &[], "");
-        assert_eq!(engines.len(), 14);
+        assert_eq!(engines.len(), 15);
         assert_eq!(engine_by_id(&engines, "e1").name, "Docs");
         assert_eq!(
             engine_by_id(&engines, "e1").brand_color.as_deref(),
